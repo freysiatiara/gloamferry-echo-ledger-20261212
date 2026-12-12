@@ -1,4 +1,6 @@
-# ⛵ Gloamferry — Ledger of Echoes
+# gloamferry-echo-ledger-20261212
+
+## ⛵ Gloamferry — Ledger of Echoes
 
 A roguelike deckbuilder: ferry the dead across a drowned river, one card at a time.
 
